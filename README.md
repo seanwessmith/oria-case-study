@@ -83,4 +83,3 @@ Oria was shipped and iterated with architecture-domain input, but the product wa
 ## Repository boundary
 
 This is a narrative portfolio artifact, not the original application repository. It intentionally has no open-source license and grants no license to the original Oria product code or assets.
-
