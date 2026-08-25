@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720" role="img" aria-labelledby="title desc">
+  <title id="title">Sanitized Oria system architecture</title>
+  <desc id="desc">A flow from connected work systems through evidence normalization, project context, agent tools, and user-facing workspaces.</desc>
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5f2e9"/>
+      <stop offset="1" stop-color="#ebe8dc"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6c786f"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="720" rx="28" fill="url(#canvas)"/>
+  <g font-family="Inter, ui-sans-serif, system-ui, sans-serif">
+    <text x="80" y="82" fill="#18221d" font-size="30" font-weight="700">From fragmented work to traceable project context</text>
+    <text x="80" y="116" fill="#677269" font-size="16">Sanitized architecture overview — no production identifiers or customer data</text>
+
+    <g fill="#ffffff" stroke="#d8d5ca" stroke-width="2">
+      <rect x="80" y="190" width="270" height="360" rx="18"/>
+      <rect x="450" y="190" width="300" height="360" rx="18"/>
+      <rect x="850" y="190" width="300" height="360" rx="18"/>
+      <rect x="1250" y="190" width="270" height="360" rx="18"/>
+    </g>
+    <g fill="none" stroke="#6c786f" stroke-width="3" marker-end="url(#arrow)">
+      <path d="M350 370 H430"/>
+      <path d="M750 370 H830"/>
+      <path d="M1150 370 H1230"/>
+    </g>
+
+    <text x="112" y="238" fill="#18221d" font-size="14" font-weight="700" letter-spacing="1">CONNECTED WORK</text>
+    <g fill="#eef3ed">
+      <rect x="112" y="270" width="206" height="52" rx="12"/>
+      <rect x="112" y="336" width="206" height="52" rx="12"/>
+      <rect x="112" y="402" width="206" height="52" rx="12"/>
+      <rect x="112" y="468" width="206" height="52" rx="12"/>
+    </g>
+    <g fill="#36443c" font-size="16">
+      <text x="140" y="302">Email &amp; calendars</text>
+      <text x="140" y="368">Files &amp; documents</text>
+      <text x="140" y="434">Project systems</text>
+      <text x="140" y="500">Model metadata</text>
+    </g>
+
+    <text x="482" y="238" fill="#18221d" font-size="14" font-weight="700" letter-spacing="1">EVIDENCE PIPELINE</text>
+    <g fill="#f5efe1">
+      <rect x="482" y="270" width="236" height="52" rx="12"/>
+      <rect x="482" y="336" width="236" height="52" rx="12"/>
+      <rect x="482" y="402" width="236" height="52" rx="12"/>
+      <rect x="482" y="468" width="236" height="52" rx="12"/>
+    </g>
+    <g fill="#55492f" font-size="16">
+      <text x="510" y="302">Normalize &amp; extract</text>
+      <text x="510" y="368">Attribute to projects</text>
+      <text x="510" y="434">Connect people &amp; files</text>
+      <text x="510" y="500">Record provenance</text>
+    </g>
+
+    <text x="882" y="238" fill="#18221d" font-size="14" font-weight="700" letter-spacing="1">PROJECT CONTEXT</text>
+    <g fill="#e5eee7">
+      <rect x="882" y="270" width="236" height="52" rx="12"/>
+      <rect x="882" y="336" width="236" height="52" rx="12"/>
+      <rect x="882" y="402" width="236" height="52" rx="12"/>
+      <rect x="882" y="468" width="236" height="52" rx="12"/>
+    </g>
+    <g fill="#324b3c" font-size="16">
+      <text x="910" y="302">Typed retrieval tools</text>
+      <text x="910" y="368">Evidence-backed claims</text>
+      <text x="910" y="434">Context traces</text>
+      <text x="910" y="500">Quality gates</text>
+    </g>
+
+    <text x="1282" y="238" fill="#18221d" font-size="14" font-weight="700" letter-spacing="1">PRODUCT SURFACES</text>
+    <g fill="#edf0e9">
+      <rect x="1282" y="270" width="206" height="52" rx="12"/>
+      <rect x="1282" y="336" width="206" height="52" rx="12"/>
+      <rect x="1282" y="402" width="206" height="52" rx="12"/>
+      <rect x="1282" y="468" width="206" height="52" rx="12"/>
+    </g>
+    <g fill="#36443c" font-size="16">
+      <text x="1310" y="302">Project workspace</text>
+      <text x="1310" y="368">Briefings</text>
+      <text x="1310" y="434">Agent conversations</text>
+      <text x="1310" y="500">Drafted actions</text>
+    </g>
+
+    <rect x="450" y="594" width="700" height="68" rx="18" fill="#17211d"/>
+    <text x="490" y="622" fill="#94a99a" font-size="13" font-weight="700" letter-spacing="1">RUNTIME BOUNDARY</text>
+    <text x="490" y="648" fill="#f3f1e9" font-size="16">React + TypeScript · Bun local runtime · Cloudflare Workers + D1 production</text>
+  </g>
+</svg>
